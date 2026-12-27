@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.DS_Store
+data/
+output/
+*.log
+# manuscript sources stay out of the repository
+*.bib
+manuscript*.tex
